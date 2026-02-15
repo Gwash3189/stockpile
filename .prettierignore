@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+*.tsbuildinfo
+
+# Coverage
+coverage/
+
+# Database files
+*.sqlite
+*.sqlite3
+*.db
+
+# Config files
+package.json
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# Changelog
+CHANGELOG.md
+
+# License
+LICENSE

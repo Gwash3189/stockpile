@@ -1,0 +1,6 @@
+export { StockpileRollback, RecordNotFound } from './errors'
+export { Stockpile } from './stockpile'
+export type { StockpileConfig, TransactionOptions } from './stockpile'
+export { Repository } from './repository'
+export type { RepositoryConfig } from './repository'
+export { Knex } from 'knex'
